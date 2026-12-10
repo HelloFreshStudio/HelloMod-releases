@@ -1,11 +1,12 @@
 {
-  "latest": "0.2.3",
+  "latest": "0.2.4",
   "versions": [
     "0.2.0",
     "0.2.1",
     "0.2.2.1",
-    "0.2.3"
+    "0.2.3",
+    "0.2.4"
   ],
-  "url": "https://github.com/HelloFreshStudio/HelloMod-releases/releases/download/v0.2.3/HelloMod.zip",
-  "sha256": "2a2f809de93f7497e82f780f038f93607028ae0bfdd33a13cd165f9d0ed842cf"
+  "url": "https://github.com/HelloFreshStudio/HelloMod-releases/releases/download/v0.2.4/HelloMod.zip",
+  "sha256": "fedcba68be142a0c7c1d4d324ce62c719a7a2282fa72e60c48146a88bb34cc55"
 }
